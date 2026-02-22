@@ -1,0 +1,228 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Football Training Pro - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Display four main training categories: ball control, shooting, dribbling, and strength conditioning",
+      "acceptanceCriteria": [
+        "Four main training categories are visible on the interface",
+        "Each category is clearly labeled and accessible",
+        "Categories include: Ball Control, Shooting Technique, Dribbling, Strength & Conditioning"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/TrainingLibrary.tsx",
+          "operation": "create",
+          "description": "Create the main training library page component that displays the four training categories (Ball Control, Shooting Technique, Dribbling, Strength & Conditioning) as navigable cards. Each category card should include the corresponding generated icon from frontend/public/assets/generated/ and link to its respective detail view."
+        },
+        {
+          "path": "frontend/src/components/CategoryCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable category card component that displays a category icon, title, and brief description. This component should accept props for icon path, title, description, and navigation target."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the TrainingLibrary page into the app routing structure and add navigation links. Ensure the training library is accessible from the main navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Display ball control exercises with descriptions and step-by-step instructions",
+      "acceptanceCriteria": [
+        "At least 5 ball control exercises are available",
+        "Each exercise includes a clear description and instructions",
+        "Exercises cover fundamental ball control skills"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/BallControlExercises.tsx",
+          "operation": "create",
+          "description": "Create the ball control exercises page that fetches and displays ball control exercises from the backend using getExercisesByType(ExerciseType.ballControl). Display each exercise with its name, description, difficulty, equipment, and step-by-step instructions. Reference the generated icon-ball-control.dim_256x256.png from frontend/public/assets/generated/ for the page header."
+        },
+        {
+          "path": "frontend/src/components/ExerciseCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable exercise card component that displays exercise name, description, difficulty level, equipment requirements, and expandable step-by-step instructions. This component should handle exercises from all categories."
+        },
+        {
+          "path": "frontend/src/hooks/useExercises.ts",
+          "operation": "create",
+          "description": "Create a custom hook for fetching exercises by type from the backend. This hook should call backend methods (getExercisesByType, getAllExercises) and provide loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for the ball control exercises page and wire it to be accessible from the training library category card."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Display shooting technique exercises with instructions on form, power, and accuracy",
+      "acceptanceCriteria": [
+        "At least 5 shooting exercises are available",
+        "Each exercise includes instructions on technique and form",
+        "Exercises cover different shooting scenarios (power shots, finesse, volleys)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ShootingExercises.tsx",
+          "operation": "create",
+          "description": "Create the shooting exercises page that fetches and displays shooting exercises from the backend using getExercisesByType(ExerciseType.shooting). Use the ExerciseCard component to display each exercise. Reference the generated icon-shooting.dim_256x256.png from frontend/public/assets/generated/ for the page header."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for the shooting exercises page and wire it to be accessible from the training library category card."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Display dribbling training exercises with instructions on moves and agility techniques",
+      "acceptanceCriteria": [
+        "At least 5 dribbling exercises are available",
+        "Each exercise includes step-by-step instructions",
+        "Exercises cover various dribbling techniques and movements"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/DribblingExercises.tsx",
+          "operation": "create",
+          "description": "Create the dribbling exercises page that fetches and displays dribbling exercises from the backend using getExercisesByType(ExerciseType.dribbling). Use the ExerciseCard component to display each exercise. Reference the generated icon-dribbling.dim_256x256.png from frontend/public/assets/generated/ for the page header."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for the dribbling exercises page and wire it to be accessible from the training library category card."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Display strength and conditioning workouts for footballers including explosiveness, endurance, and core strength exercises",
+      "acceptanceCriteria": [
+        "At least 6 strength exercises are available",
+        "Exercises target football-specific muscle groups",
+        "Instructions include proper form and repetition guidance"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/StrengthExercises.tsx",
+          "operation": "create",
+          "description": "Create the strength and conditioning exercises page that fetches and displays strength exercises from the backend using getExercisesByType(ExerciseType.strengthConditioning). Use the ExerciseCard component to display each exercise. Reference the generated icon-strength.dim_256x256.png from frontend/public/assets/generated/ for the page header."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for the strength exercises page and wire it to be accessible from the training library category card."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Display pre-built professional training routines inspired by elite players combining multiple exercise types",
+      "acceptanceCriteria": [
+        "At least 4 professional routines are available (one inspired by each player mentioned)",
+        "Each routine includes multiple exercises from different categories",
+        "Routines display estimated duration and difficulty level",
+        "Each routine includes a brief description of the focus area"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProfessionalRoutines.tsx",
+          "operation": "create",
+          "description": "Create the professional routines page that fetches and displays all professional routines from the backend using getAllProfessionalRoutines(). Display each routine with its name, inspired-by attribution, description, duration, focus areas, and the list of included exercises. Make routines clickable to view full details."
+        },
+        {
+          "path": "frontend/src/pages/RoutineDetail.tsx",
+          "operation": "create",
+          "description": "Create a routine detail page that displays the complete information for a selected professional routine including all exercises with their full instructions. Fetch the specific routine using getProfessionalRoutine() with the routine name."
+        },
+        {
+          "path": "frontend/src/components/RoutineCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable routine card component that displays routine name, inspired-by player, duration, difficulty, focus areas, and exercise count. This component should be clickable and navigate to the routine detail view."
+        },
+        {
+          "path": "frontend/src/hooks/useRoutines.ts",
+          "operation": "create",
+          "description": "Create a custom hook for fetching professional routines from the backend. This hook should call getAllProfessionalRoutines() and getProfessionalRoutine() methods and provide loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for the professional routines list page and routine detail page. Wire the routines section to be accessible from the main navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Display diet and nutrition guidance including meal suggestions, hydration tips, and performance optimization principles",
+      "acceptanceCriteria": [
+        "Nutrition section is accessible from the main interface",
+        "At least 5 meal suggestions with nutritional focus are provided",
+        "Hydration and recovery nutrition tips are included",
+        "Guidelines reference football-specific nutritional needs"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/NutritionGuidance.tsx",
+          "operation": "create",
+          "description": "Create the nutrition guidance page that fetches and displays all nutrition guidance topics from the backend using getAllNutritionGuidance(). Display each topic with its tips, meal suggestions, and hydration recommendations. Organize content in an easily scannable format with clear sections for different nutrition topics."
+        },
+        {
+          "path": "frontend/src/components/NutritionCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable nutrition card component that displays a nutrition topic with its tips, meal suggestions, and hydration tips in an organized, readable layout."
+        },
+        {
+          "path": "frontend/src/hooks/useNutrition.ts",
+          "operation": "create",
+          "description": "Create a custom hook for fetching nutrition guidance from the backend. This hook should call getAllNutritionGuidance() and provide loading and error states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for the nutrition guidance page and wire it to be accessible from the main navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Apply modern, athletic visual theme with dynamic colors, bold typography, and energetic layout",
+      "acceptanceCriteria": [
+        "Consistent color scheme is applied throughout the app",
+        "Typography is bold and athletic in style",
+        "Layout conveys energy and professionalism",
+        "Visual theme is coherent across all pages and components"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the global CSS to define a modern athletic color scheme avoiding blue and purple (consider greens, oranges, reds, blacks, and whites). Define CSS custom properties for primary, secondary, accent colors, and background shades. Apply bold, athletic typography with modern font selections and weights."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind configuration to include custom colors that align with the athletic theme, custom font families for bold typography, and any custom spacing or animation utilities to create an energetic, dynamic feel."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a layout component that wraps all pages with consistent navigation, header featuring the hero-training.dim_1920x1080.png from frontend/public/assets/generated/ as a hero background, and footer. Apply the athletic theme styling consistently across the layout structure."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all routes with the Layout component to ensure consistent theme application across all pages."
+        }
+      ]
+    }
+  ]
+}

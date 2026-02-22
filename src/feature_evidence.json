@@ -1,0 +1,164 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-training-library-displaying-different-football-technique-categories-ball-control-shooting-dribbling-and-strength-conditioning",
+      "featureTitle": "Create a training library displaying different football technique categories: ball control, shooting, dribbling, and strength conditioning",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CategoryCard.tsx",
+        "frontend/src/pages/TrainingLibrary.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-ball-control-training-exercises-with-descriptions-and-step-by-step-instructions-for-improving-touch-and-technique",
+      "featureTitle": "Implement ball control training exercises with descriptions and step-by-step instructions for improving touch and technique",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ExerciseCard.tsx",
+        "frontend/src/pages/BallControlExercises.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-shooting-technique-exercises-with-instructions-on-proper-form-power-and-accuracy-improvement",
+      "featureTitle": "Implement shooting technique exercises with instructions on proper form, power, and accuracy improvement",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ShootingExercises.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-dribbling-training-exercises-with-instructions-on-moves-agility-and-ball-manipulation-techniques",
+      "featureTitle": "Implement dribbling training exercises with instructions on moves, agility, and ball manipulation techniques",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/DribblingExercises.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-strength-and-conditioning-workouts-specifically-designed-for-footballers-including-exercises-for-explosiveness-endurance-and-core-strength",
+      "featureTitle": "Implement strength and conditioning workouts specifically designed for footballers, including exercises for explosiveness, endurance, and core strength",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/StrengthExercises.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-pre-built-professional-training-routines-inspired-by-elite-players-messi-ronaldo-neymar-lamine-yamal-combining-multiple-exercise-types-into-structured-programs",
+      "featureTitle": "Create pre-built professional training routines inspired by elite players (Messi, Ronaldo, Neymar, Lamine Yamal) combining multiple exercise types into structured programs",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/RoutineCard.tsx",
+        "frontend/src/pages/ProfessionalRoutines.tsx",
+        "frontend/src/pages/RoutineDetail.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-diet-and-nutrition-guidance-for-footballers-including-meal-suggestions-hydration-tips-and-nutrition-principles-for-performance-optimization",
+      "featureTitle": "Add diet and nutrition guidance for footballers including meal suggestions, hydration tips, and nutrition principles for performance optimization",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/NutritionCard.tsx",
+        "frontend/src/pages/NutritionGuidance.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-modern-athletic-visual-theme-with-dynamic-colors-avoiding-blue-and-purple-bold-typography-and-energetic-layout-that-evokes-professional-football-training-environments",
+      "featureTitle": "Design a modern, athletic visual theme with dynamic colors (avoiding blue and purple), bold typography, and energetic layout that evokes professional football training environments",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

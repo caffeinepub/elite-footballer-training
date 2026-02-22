@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router configuration defining all routes for the football training app including home, training categories, routines, and nutrition pages.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero section featuring training background image, feature cards for main sections, and call-to-action areas to guide users into the app.",
+  "frontend/src/pages/TrainingLibrary.tsx": "Training library overview page displaying four main training categories (ball control, shooting, dribbling, strength) as navigable cards.",
+  "frontend/src/pages/BallControlExercises.tsx": "Ball control exercises page that fetches and displays ball control exercises from the backend with loading states and empty state handling.",
+  "frontend/src/pages/ShootingExercises.tsx": "Shooting technique exercises page that fetches and displays shooting exercises from the backend with loading states and empty state handling.",
+  "frontend/src/pages/DribblingExercises.tsx": "Dribbling exercises page that fetches and displays dribbling exercises from the backend with loading states and empty state handling.",
+  "frontend/src/pages/StrengthExercises.tsx": "Strength and conditioning exercises page that fetches and displays strength exercises from the backend with loading states and empty state handling.",
+  "frontend/src/pages/ProfessionalRoutines.tsx": "Professional routines listing page that displays all elite player-inspired training routines with loading and empty states.",
+  "frontend/src/pages/RoutineDetail.tsx": "Detailed view of a single professional routine showing all exercises, duration, focus areas, and complete instructions.",
+  "frontend/src/pages/NutritionGuidance.tsx": "Nutrition guidance page displaying all nutrition topics with tips, meal suggestions, and hydration advice from the backend.",
+  "frontend/src/components/Layout.tsx": "Main layout component with sticky header navigation, mobile menu, and footer with social links and attribution.",
+  "frontend/src/components/CategoryCard.tsx": "Reusable card component for displaying training categories with icon, title, description, and hover effects.",
+  "frontend/src/components/ExerciseCard.tsx": "Reusable card component for displaying individual exercises with difficulty badge, equipment info, and expandable step-by-step instructions.",
+  "frontend/src/components/RoutineCard.tsx": "Reusable card component for displaying professional routine summaries with duration, exercise count, and focus areas, using useNavigate hook for type-safe routing to routine detail pages.",
+  "frontend/src/components/NutritionCard.tsx": "Reusable card component for displaying nutrition guidance with expandable sections for tips, meals, and hydration.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching exercises by type, professional routines, and nutrition guidance from the backend with proper loading states.",
+  "frontend/src/index.css": "Global styles with athletic color scheme using OKLCH colors featuring energetic orange accents, black/white base, and custom utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with athletic theme colors, custom border radius values, Inter font family, and enhanced shadows for the energetic design system."
+}

@@ -1,0 +1,87 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-21T22:02:31.675Z",
+  "summary": "The implementation provides a comprehensive football training app with frontend routing, backend data structures, and UI components. However, the diff is truncated and does not show actual exercise data, routine data, or nutrition content being seeded/initialized in the backend. Without evidence of populated data, several acceptance criteria cannot be verified as implemented.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "At least 5 ball control exercises are available with descriptions and step-by-step instructions",
+      "reason": "Backend structure supports exercises but no evidence of actual exercise data being populated. The diff shows only data structure definitions and query functions, not initialization of the required 5+ ball control exercises.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "requirement": "At least 5 shooting exercises are available with instructions on technique and form covering different shooting scenarios",
+      "reason": "Backend structure exists but no evidence of populated shooting exercise data in the truncated diff.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "At least 5 dribbling exercises are available with step-by-step instructions covering various techniques",
+      "reason": "Backend structure exists but no evidence of populated dribbling exercise data in the truncated diff.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "requirement": "At least 6 strength exercises are available targeting football-specific muscle groups with proper form and repetition guidance",
+      "reason": "Backend structure exists but no evidence of populated strength exercise data in the truncated diff.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "requirement": "At least 4 professional routines inspired by Messi, Ronaldo, Neymar, and Lamine Yamal with multiple exercises, duration, and difficulty levels",
+      "reason": "Backend structure supports routines but no evidence of actual routine data being populated with the required 4 professional player-inspired routines.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "At least 5 meal suggestions with nutritional focus, hydration tips, and football-specific nutritional needs",
+      "reason": "Backend structure exists for nutrition guidance but no evidence of populated nutrition data with the required 5+ meal suggestions and hydration tips.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.75,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/CategoryCard.tsx",
+    "frontend/src/components/ExerciseCard.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/NutritionCard.tsx",
+    "frontend/src/components/RoutineCard.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/BallControlExercises.tsx",
+    "frontend/src/pages/DribblingExercises.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/NutritionGuidance.tsx",
+    "frontend/src/pages/ProfessionalRoutines.tsx",
+    "frontend/src/pages/RoutineDetail.tsx",
+    "frontend/src/pages/ShootingExercises.tsx",
+    "frontend/src/pages/StrengthExercises.tsx",
+    "frontend/src/pages/TrainingLibrary.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

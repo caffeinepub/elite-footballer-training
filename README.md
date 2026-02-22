@@ -1,2 +1,3 @@
-# elite-footballer-training
-Exported from Caffeine project: Elite Footballer Training
+## Football Training Pro
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

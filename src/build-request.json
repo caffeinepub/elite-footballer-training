@@ -1,0 +1,153 @@
+{
+  "kind": "build_request",
+  "title": "Build simplified football training app with routines and exercises",
+  "projectName": "Football Training Pro",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a training library displaying different football technique categories: ball control, shooting, dribbling, and strength conditioning",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2",
+          "msg-4"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Four main training categories are visible on the interface",
+        "Each category is clearly labeled and accessible",
+        "Categories include: Ball Control, Shooting Technique, Dribbling, Strength & Conditioning"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement ball control training exercises with descriptions and step-by-step instructions for improving touch and technique",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 5 ball control exercises are available",
+        "Each exercise includes a clear description and instructions",
+        "Exercises cover fundamental ball control skills"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement shooting technique exercises with instructions on proper form, power, and accuracy improvement",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 5 shooting exercises are available",
+        "Each exercise includes instructions on technique and form",
+        "Exercises cover different shooting scenarios (power shots, finesse, volleys)"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement dribbling training exercises with instructions on moves, agility, and ball manipulation techniques",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 5 dribbling exercises are available",
+        "Each exercise includes step-by-step instructions",
+        "Exercises cover various dribbling techniques and movements"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement strength and conditioning workouts specifically designed for footballers, including exercises for explosiveness, endurance, and core strength",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 6 strength exercises are available",
+        "Exercises target football-specific muscle groups",
+        "Instructions include proper form and repetition guidance"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create pre-built professional training routines inspired by elite players (Messi, Ronaldo, Neymar, Lamine Yamal) combining multiple exercise types into structured programs",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 4 professional routines are available (one inspired by each player mentioned)",
+        "Each routine includes multiple exercises from different categories",
+        "Routines display estimated duration and difficulty level",
+        "Each routine includes a brief description of the focus area"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add diet and nutrition guidance for footballers including meal suggestions, hydration tips, and nutrition principles for performance optimization",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Nutrition section is accessible from the main interface",
+        "At least 5 meal suggestions with nutritional focus are provided",
+        "Hydration and recovery nutrition tips are included",
+        "Guidelines reference football-specific nutritional needs"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Design a modern, athletic visual theme with dynamic colors (avoiding blue and purple), bold typography, and energetic layout that evokes professional football training environments",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent color scheme is applied throughout the app",
+        "Typography is bold and athletic in style",
+        "Layout conveys energy and professionalism",
+        "Visual theme is coherent across all pages and components"
+      ]
+    }
+  ],
+  "constraints": [
+    "Keep the initial version focused on displaying training content and routines without complex tracking features",
+    "All exercise and routine data should be stored in the backend for easy management"
+  ],
+  "nonGoals": [
+    "Progress tracking or user performance analytics",
+    "Video demonstrations or animated instructions",
+    "Social features or community functionality",
+    "Personalized AI-generated workout plans",
+    "Integration with wearable fitness devices"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero background image showing a dynamic football training scene with athletic energy (hero-training.dim_1920x1080.png)",
+      "Icon representing ball control exercises with a football and footwork motion (icon-ball-control.dim_256x256.png)",
+      "Icon representing shooting technique with a player striking a ball (icon-shooting.dim_256x256.png)",
+      "Icon representing dribbling skills with agile movement (icon-dribbling.dim_256x256.png)",
+      "Icon representing strength training with athletic conditioning (icon-strength.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}
